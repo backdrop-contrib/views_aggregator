@@ -14,8 +14,7 @@ module comes in. Unlike Views and ViewsCalc, this module:
 - on Views of type "Webform submissions" the module supports the field "Webform
   submission data: Value"
 
-Basics Recap: what is aggregation again?
-----------------------------------------
+## Basics Recap: what is aggregation again?
 In the context of Views and this module, aggregation is the process of grouping
 and collapsing result rows on the identical values of ONE column, while at the
 same time applying "summary" functions on other columns. For example you can
@@ -23,8 +22,7 @@ group the result set on a taxonomy term, so that all rows sharing the same
 value of the taxonomy column are represented as single rows, with aggregation
 functions, like TALLY, SUM, or ENUMERATE applied to the remaining columns.
 
-Example
--------
+### Example
 Say the original View based on raw database results looks like below.
 
 Industry|Company Name |     Turnover |
@@ -61,8 +59,7 @@ Totals      |                  5 | $695,000,000 |
 ------------------------------------------------
 
 
-HOW TO USE
-----------
+## How to use
 On the main Views UI page, admin/structure/views/view/YOUR-VIEW/edit/page,
 under Format, click and select "Table with aggregation options". Having arrived
 at the Settings page, follow the hints under the header "Style Options".
@@ -83,8 +80,7 @@ the total number of rows remains the same, but the rows are grouped in separate
 tables. With this module, the number of rows is reduced as they are grouped and
 collapsed, but the end result is always a single table.
 
-FUNCTION PARAMETERS
--------------------
+## Function parameters
 Functions marked with an asterisk take an optional parameter.
 
 "Group and Compress" takes an optional keyword 'case-insensitive' (in English or
@@ -100,8 +96,7 @@ and "Enumerate" and ' - ' for "Range".
 
 "Filter rows" and "Count" take a regular expression. This is explained below.
 
-REGEXPS
--------
+## REGEXPS
 Some aggregation functions, like "Filter rows" and "Count" take a regular
 expression as a parameter. In its simplest form a regular expression is a word
 or part of a word you want to filter on. If you use regexps in this way, you may
@@ -118,8 +113,7 @@ Expression       |  Result                                                      
 
 Ref: http://work.lauralemay.com/samples/perl.html (for PERL, but quite good)
 
-LIMITATIONS
------------
+## Limitations
 - If an aggregation function result does not display correctly, try changing the
   field formatter. For example use "Plain text", rather than "Default".
 - Views-style table grouping, whereby the original table is split into smaller
@@ -134,21 +128,27 @@ LIMITATIONS
   the "Theme debug" option provided by the Devel module.
 
 
-ACKNOWLEDGMENT
---------------
+## Acknowledgements
 The UI of this module borrows heavily from Views Calc and the work by the
 authors and contributors done on that module is gratefully acknowledged.
 
-REFs
-----
+## Refs
 - https://drupal.org/node/1219356#comment-4782582
 - https://drupal.org/node/1219356#comment-6909160
 - https://drupal.org/node/1300900
 - https://drupal.org/node/1791796
 - https://drupal.org/node/1140896#comment-7657061
 
-CREDITS
--------
-- Current Backport version maintainer: [argiepiano](https://github.com/argiepiano)  
+## Current maintainers
+
+- [argiepiano](https://github.com/argiepiano)
+- Seeking co-maintainers
+
+## Credits
+- Ported to Backdrop by: [argiepiano](https://github.com/argiepiano)  
 - Original Drupal module supporting organizations:
   - [flink](https://www.drupal.org/flink) all development and support
+
+## License
+This project is GPL v2 software. See the LICENSE.txt file in this directory
+for complete text.
